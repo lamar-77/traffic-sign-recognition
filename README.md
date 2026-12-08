@@ -6,7 +6,6 @@ A deep learning project for classifying German traffic signs using CNN.
 
 **Final result:** 94.59% accuracy on the GTSRB test set (12,630 images).
 
-![App screenshot](assets/screenshot.png)ٍ
 
 ## Project Idea
 
